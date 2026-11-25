@@ -1,0 +1,85 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Ahmed",
+      "attendance": true,
+      "subjects": [
+        {
+          "name": "Math",
+          "grade": 90
+        },
+        {
+          "name": "Networks",
+          "grade": 85
+        },
+        {
+          "name": "math",
+          "grade": 90
+        },
+        {
+          "name": "ةشبي",
+          "grade": 789
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Sara",
+      "attendance": true,
+      "subjects": [
+        {
+          "name": "نهخه",
+          "grade": 56
+        }
+      ]
+    },
+    {
+      "id": "2374",
+      "name": "mariem ",
+      "attendance": true,
+      "subjects": []
+    },
+    {
+      "id": "81dd",
+      "name": "mariem",
+      "attendance": true,
+      "subjects": []
+    },
+    {
+      "id": "19b1",
+      "name": "mariem",
+      "attendance": null,
+      "subjects": []
+    },
+    {
+      "id": "2952",
+      "name": "nana",
+      "attendance": null,
+      "subjects": []
+    },
+    {
+      "id": "45e2",
+      "name": "mahmode",
+      "attendance": null,
+      "subjects": []
+    },
+    {
+      "id": "077b",
+      "name": "Mariem",
+      "attendance": null,
+      "subjects": []
+    },
+    {
+      "id": "a359",
+      "name": "مريم",
+      "attendance": false,
+      "subjects": [
+        {
+          "name": "math",
+          "grade": 68
+        }
+      ]
+    }
+  ]
+}

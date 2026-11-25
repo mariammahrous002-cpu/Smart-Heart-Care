@@ -1,0 +1,8 @@
+[
+  {
+    "User_id": 2,
+    "Title": "Appointment Reminder",
+    "Message": "You have an appointment tomorrow",
+    "Type": "Reminder"
+  }
+]

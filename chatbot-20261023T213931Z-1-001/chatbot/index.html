@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HeartBeat Bot — AI Cardiac Specialist</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="app-wrapper">
+
+    <!-- ═══════════════════ HEADER ═══════════════════ -->
+    <header class="header">
+      <div class="header-left">
+        <div class="logo-icon">🫀</div>
+        <div class="header-info">
+          <h1 class="app-title">Heart<span>Beat</span> Bot</h1>
+          <canvas id="ecg-canvas" width="260" height="34"></canvas>
+          <p class="app-tagline" id="app-tagline">AI Cardiac Specialist · ECG Analysis · Treatment Plans</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <button class="hdr-btn" id="lang-btn" title="Toggle Language">🌐 عربي</button>
+        <button class="hdr-btn" id="theme-btn" title="Toggle Theme">☀️</button>
+        <button class="hdr-btn" id="clear-btn">🗑️ <span id="clear-label">New Chat</span></button>
+      </div>
+    </header>
+
+    <!-- ═══════════════════ VITAL SIGNS BAR ═══════════════════ -->
+    <div class="vital-bar" id="vital-bar">
+      <div class="vital-item"><div class="vital-dot"></div><span id="v-hr">HR: 72 bpm</span></div>
+      <div class="vital-item"><div class="vital-dot"></div><span id="v-bp">BP: 120/80</span></div>
+      <div class="vital-item"><div class="vital-dot"></div><span id="v-spo2">SpO₂: 98%</span></div>
+      <div class="vital-item"><div class="vital-dot"></div><span id="v-status">SINUS RHYTHM</span></div>
+      <div class="vital-item">
+        <div class="vital-dot" style="background:var(--vital-green);box-shadow:0 0 8px var(--vital-green)"></div>
+        <span id="v-ai">AI ACTIVE</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════════ QUICK PROMPTS ═══════════════════ -->
+    <div class="quick-grid" id="quick-grid">
+      <button class="quick-btn" data-key="ecg">📈 <span id="q-ecg">ECG Reading</span></button>
+      <button class="quick-btn" data-key="angina">💔 <span id="q-angina">Angina</span></button>
+      <button class="quick-btn" data-key="bp">🩺 <span id="q-bp">Hypertension</span></button>
+      <button class="quick-btn" data-key="hf">🫀 <span id="q-hf">Heart Failure</span></button>
+      <button class="quick-btn" data-key="afib">⚡ <span id="q-afib">Atrial Fib</span></button>
+      <button class="quick-btn" data-key="mi">🚨 <span id="q-mi">MI / STEMI</span></button>
+    </div>
+
+    <!-- ═══════════════════ CHAT WINDOW ═══════════════════ -->
+    <div class="chat-window">
+      <div class="messages-area" id="messages-area"></div>
+
+      <!-- Error Banner -->
+      <div class="error-banner hidden" id="error-banner"></div>
+
+      <!-- Input Area -->
+      <div class="input-area">
+        <!-- Image Preview -->
+        <div class="image-preview hidden" id="image-preview">
+          <img id="preview-img" src="" alt="preview" />
+          <span class="preview-label" id="preview-label">✅ ECG Image attached — ready for analysis</span>
+          <button class="preview-remove" id="preview-remove">×</button>
+        </div>
+
+        <div class="input-row">
+          <button class="attach-btn" id="attach-btn" title="Upload ECG Image">📎</button>
+          <input type="file" id="file-input" accept="image/*" style="display:none" />
+          <textarea
+            id="chat-input"
+            class="chat-textarea"
+            rows="2"
+            placeholder="Describe symptoms, paste ECG data, or upload an ECG image for analysis..."
+          ></textarea>
+          <button class="send-btn" id="send-btn">▶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════ FOOTER ═══════════════════ -->
+    <footer class="footer" id="footer-text">
+      ⚕️ For educational purposes only · Always consult a qualified physician &nbsp;
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

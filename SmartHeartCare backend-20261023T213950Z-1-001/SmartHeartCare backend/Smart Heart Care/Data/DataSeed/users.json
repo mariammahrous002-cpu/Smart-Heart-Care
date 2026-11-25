@@ -1,0 +1,23 @@
+[
+  {
+    "Full_Name": "Dr Ahmed",
+    "Email": "doctor@test.com",
+    "PasswordHash": "Doctor@123",
+    "Role": "Doctor",
+    "Phone": "01000000000"
+  },
+  {
+    "Full_Name": "Ali Hassan",
+    "Email": "patient@test.com",
+    "PasswordHash": "Patient@123",
+    "Role": "Patient",
+    "Phone": "01100000000"
+  },
+  {
+    "Full_Name": "System Admin",
+    "Email": "admin@test.com",
+    "PasswordHash": "Admin@123",
+    "Role": "Admin",
+    "Phone": "01200000000"
+  }
+]

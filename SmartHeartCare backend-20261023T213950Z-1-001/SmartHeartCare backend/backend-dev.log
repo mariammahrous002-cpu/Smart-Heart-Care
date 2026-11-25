@@ -1,0 +1,11 @@
+Using launch settings from Smart Heart Care\Properties\launchSettings.json...
+Building...
+Starting Smart Heart Care database seeding...
+Smart Heart Care database seeding completed.
+[00:34:33 WRN] Failed to determine the https port for redirect.
+[00:34:36 INF] HTTP GET /api/Doctors responded 401 in 3163.4047 ms
+[00:34:43 INF] HTTP POST /api/AiChat responded 200 in 10129.5683 ms
+[00:35:01 WRN] You do not have a valid license key for the Lucky Penny software AutoMapper. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+[00:35:01 INF] HTTP POST /api/Auth/login responded 200 in 746.9378 ms
+[00:35:02 INF] HTTP GET /api/Dashboard/doctor/patient responded 200 in 463.6692 ms
+[00:35:09 INF] HTTP POST /api/Auth/reset-password responded 400 in 20.2052 ms

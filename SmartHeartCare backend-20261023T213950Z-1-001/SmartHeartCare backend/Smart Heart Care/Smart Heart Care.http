@@ -1,0 +1,75 @@
+@SmartHeartCare_HostAddress = https://localhost:7104
+@token = paste-access-token-here
+@refreshToken = paste-refresh-token-here
+
+### Login
+POST {{SmartHeartCare_HostAddress}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@test.com",
+  "password": "Admin@123"
+}
+
+### Refresh token
+POST {{SmartHeartCare_HostAddress}}/api/Auth/refresh-token
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### Revoke refresh token
+POST {{SmartHeartCare_HostAddress}}/api/Auth/revoke-refresh-token
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### Me
+GET {{SmartHeartCare_HostAddress}}/api/Auth/me
+Authorization: Bearer {{token}}
+
+### Doctors
+GET {{SmartHeartCare_HostAddress}}/api/Doctors
+Authorization: Bearer {{token}}
+
+### Doctor working hours
+GET {{SmartHeartCare_HostAddress}}/api/Doctors/1/working-hours
+Authorization: Bearer {{token}}
+
+### Add doctor working hour
+POST {{SmartHeartCare_HostAddress}}/api/Doctors/1/working-hours
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "dayOfWeek": "Monday",
+  "startTime": "09:00",
+  "endTime": "17:00",
+  "slotMinutes": 30,
+  "isActive": true
+}
+
+### Available slots
+GET {{SmartHeartCare_HostAddress}}/api/Appointments/doctors/1/available-slots?date=2026-06-01&slotMinutes=30
+Authorization: Bearer {{token}}
+
+### Create medication with reminder
+POST {{SmartHeartCare_HostAddress}}/api/Medications
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "drugName": "Aspirin",
+  "dosage": "81mg",
+  "frequency": "Once daily",
+  "reminderTime": "09:30",
+  "startDate": "2026-06-01T00:00:00Z"
+}
+
+### Notifications
+GET {{SmartHeartCare_HostAddress}}/api/Notifications
+Authorization: Bearer {{token}}
